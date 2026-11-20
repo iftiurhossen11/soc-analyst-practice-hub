@@ -1,24 +1,5 @@
-# Local evidence and generated lab output
-**/output/*
-**/artifacts/analysis-summary.md
-**/artifacts/unique_ips.txt
-**/artifacts/suspicious_ips.txt
-**/artifacts/not-found-urls.txt
-**/artifacts/run-*/
-**/artifacts/local-capture/
+# Local-only evidence that contains identifying details
 **/screenshots/private/
-# The supplied Lab 3 PDF contains identifying details; keep the original local-only.
-/Module 1/Lab 3 — Remote Access Tools/reports/Remote_Access_Tools_Lab_Report.pdf
-/screenshots/
-*.evtx
-*.pcap
-*.pcapng
-*.etl
-*.dmp
-*.har
-
-# Local editor and operating-system files
-.vscode/
-.idea/
-Thumbs.db
-Desktop.ini
+# The supplied Lab 3 PDF and original screenshots contain identifying details.
+/Module 1/Lab 3 — Remote Access Tools/reports/Remote_Access_Tools_Lab_Report*.pdf
+/Module 1/Lab 3 — Remote Access Tools/screenshots/source-*.jpeg

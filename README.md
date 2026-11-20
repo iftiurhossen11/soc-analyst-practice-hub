@@ -1,54 +1,35 @@
 # SOC Analyst Practice Hub
 
-Hands-on, defensive SOC practice using synthetic data and systems you own or are explicitly authorized to investigate.
+An evidence archive for three defensive SOC labs. Lab instructions, source datasets, and analysis tools are not included; the reports and screenshots document the work and its findings.
 
-This repository organizes defensive SOC analyst training into Module 1 and its hands-on labs. Lab 1 contains the earlier SOC practice material, Lab 2 covers Apache log analysis with CLI tools, and Lab 3 covers secure remote administration with SSH/SFTP clients.
+## Lab 1 — Windows Security Log Analysis
 
-## Learning path
+**Focus:** Investigate Windows Security events and distinguish suspicious activity from routine administration.
 
-| Module | Focus | Lab output |
-|---|---|---|
-| Module 1 Lab 1 | Earlier SOC practice and capstone material | [Windows Security Log Analysis](<Module 1/Lab 1 — Windows Security Log Analysis/README.md>) |
-| Module 1 Lab 2 | Log analysis with Linux CLI tools | [Apache Log Analysis](<Module 1/Lab 2 — Log Analysis with CLI Tools/README.md>) |
-| Module 1 Lab 3 | Secure remote administration and file transfer | [Remote Access Tools](<Module 1/Lab 3 — Remote Access Tools/README.md>) |
+- Review successful and failed logons, time ranges, event XML fields, source addresses, and logon types.
+- Correlate events such as explicit-credential use, privilege assignments, account changes, and share access.
+- Analyze a synthetic dataset offline and document findings, limitations, and follow-up evidence.
+- **Reports:** [Report archive](<Module 1/Lab 1 — Windows Security Log Analysis/reports/>), including the [supplemental PDF](<Module 1/Lab 1 — Windows Security Log Analysis/reports/WINDOWS-SECURITY-LOG-ANALYSIS-REPORT-SUPPLEMENTAL.pdf>).
+- **Screenshots:** [25 evidence images](<Module 1/Lab 1 — Windows Security Log Analysis/screenshots/>) covering PowerShell queries, event details, summaries, offline analysis, and report exports.
 
-Start with [Module 1](<Module 1/README.md>). Every dataset is synthetic; sample IPs use documentation-only ranges.
+## Lab 2 — Log Analysis with CLI Tools
 
-## Quick start
+**Focus:** Analyze a fictional Apache access log with Linux command-line tools.
 
-Requirements for Module 1, Lab 1:
+- Count requests and unique clients; summarize status codes, paths, methods, and activity by time.
+- Review scanning and web-attack-like request patterns as investigative leads, not proof of compromise.
+- **Reports:** [Report archive](<Module 1/Lab 2 — Log Analysis with CLI Tools/reports/>), including the completion report, report template, and [supplemental PDF](<Module 1/Lab 2 — Log Analysis with CLI Tools/reports/LOG-ANALYSIS-KALI-EVIDENCE-REPORT-SUPPLEMENTAL.pdf>).
+- **Screenshots:** [11 Kali evidence images](<Module 1/Lab 2 — Log Analysis with CLI Tools/screenshots/>) showing the sample log, counts, status codes, pattern review, command-line exercises, and generated report.
 
-- Windows PowerShell 5.1 or PowerShell 7
-- No administrator rights or external services are needed for the offline exercise
+## Lab 3 — Remote Access Tools
 
-From the [Lab 1 directory](<Module 1/Lab 1 — Windows Security Log Analysis/>):
+**Focus:** Compare secure SSH and SFTP administration tools in an isolated, host-only virtual lab.
 
-```powershell
-.\tools\Analyze-SecurityEvents.ps1 `
-  -InputPath .\data\windows-security-events.csv `
-  -OutputPath .\output\windows-security-analysis.md
-```
+- Use FileZilla and WinSCP for SFTP, and PuTTY and MobaXterm for SSH.
+- Verify the SSH host-key fingerprint, transfer a harmless test file, compare SHA-256 hashes, and document cleanup.
+- **Reports:** [Report archive](<Module 1/Lab 3 — Remote Access Tools/reports/>), with a sanitized completion summary and report template. The original PDF is local-only.
+- **Screenshots:** [Screenshot archive](<Module 1/Lab 3 — Remote Access Tools/screenshots/>). The nine original screenshots are local-only and excluded from Git because they contain identifying details.
 
-The script reads only the supplied CSV and writes the report at the path you specify. It does not query or change Windows logs, create test events, contact a network, or change execution policy. If the output already exists, choose another path or explicitly pass `-Force`.
+## Privacy
 
-## Repository layout
-
-```text
-Module 1/       Module 1 Windows Security logs and PowerShell
-  README.md
-  Lab 1 — Windows Security Log Analysis/  Lab 1 with the earlier practice material
-    supporting-labs/  Additional earlier lab material and capstone
-  Lab 2 — Log Analysis with CLI Tools/  Lab 2 with CLI log analysis
-  Lab 3 — Remote Access Tools/  Lab 3 with SSH and SFTP clients
-```
-
-## Safety and privacy
-
-- Use only data and systems you own or have explicit permission to investigate.
-- Do not run password-guessing, malware, exploit, or unauthorized authentication tests.
-- Do not publish real event logs, `.evtx` files, screenshots, usernames, hostnames, tokens, or customer data.
-- The screenshots supplied with the source material show a real Windows profile, computer name, and Security log activity. The published copies have account and device identifiers redacted; never publish the unredacted originals. See the [Module 1 screenshot guide](<Module 1/Lab 1 — Windows Security Log Analysis/screenshots/README.md>) for image descriptions and synthetic demonstrations.
-- Lab 3's original report PDF and unredacted source screenshots contain personal and machine-identifying details. They are kept locally and excluded from Git; do not force-add or publish them.
-- All findings are hypotheses until validated against authorized, relevant context. A single event is not proof of compromise.
-
-See [SAFETY.md](SAFETY.md) before starting. Contributions and lab reports should use synthetic or properly sanitized data.
+The original Remote Access PDF and screenshots contain personal and machine-identifying information. They remain local and are excluded by `.gitignore`; do not force-add or publish them.
