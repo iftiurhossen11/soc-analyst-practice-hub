@@ -1,5 +1,10 @@
-# Local-only evidence that contains identifying details
+# Original student reports contain identifying information; keep them local.
+/Module 1/Lab 1 — Windows Security Log Analysis/reports/Windows-Security-Log-Analysis.pdf
+/Module 1/Lab 2 — Log Analysis with CLI Tools/reports/Log_Analysis_Kali_Evidence_Report.pdf
+/Module 1/Lab 3 — Remote Access Tools/reports/Remote_Access_Tools.pdf
+/Module 1/Lab 4 — Security Moitoring Tools/reports/Security_Monitoring_Tools.pdf
+
+# These source screenshots show account, device, or private network details.
 **/screenshots/private/
-# The supplied Lab 3 PDF and original screenshots contain identifying details.
-/Module 1/Lab 3 — Remote Access Tools/reports/Remote_Access_Tools_Lab_Report*.pdf
 /Module 1/Lab 3 — Remote Access Tools/screenshots/source-*.jpeg
+/Module 1/Lab 4 — Security Moitoring Tools/screenshots/*.jpeg
