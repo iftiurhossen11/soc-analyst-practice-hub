@@ -1,35 +1,50 @@
 # SOC Analyst Practice Hub
 
-An evidence archive for three defensive SOC labs. Lab instructions, source datasets, and analysis tools are not included; the reports and screenshots document the work and its findings.
+A portfolio of three defensive SOC labs. This repository contains lab reports and selected evidence; lab instructions, analysis tools, and source datasets are not included.
 
 ## Lab 1 — Windows Security Log Analysis
 
-**Focus:** Investigate Windows Security events and distinguish suspicious activity from routine administration.
+Reviewed Windows Security events to distinguish suspicious indicators from routine administration.
 
-- Review successful and failed logons, time ranges, event XML fields, source addresses, and logon types.
-- Correlate events such as explicit-credential use, privilege assignments, account changes, and share access.
-- Analyze a synthetic dataset offline and document findings, limitations, and follow-up evidence.
-- **Reports:** [Report archive](<Module 1/Lab 1 — Windows Security Log Analysis/reports/>), including the [supplemental PDF](<Module 1/Lab 1 — Windows Security Log Analysis/reports/WINDOWS-SECURITY-LOG-ANALYSIS-REPORT-SUPPLEMENTAL.pdf>).
-- **Screenshots:** [25 evidence images](<Module 1/Lab 1 — Windows Security Log Analysis/screenshots/>) covering PowerShell queries, event details, summaries, offline analysis, and report exports.
+- Analyzed successful and failed logons, event details, time ranges, and logon types.
+- Correlated credential, privilege, account-management, and share-access events.
+- Documented findings and limitations using synthetic data.
+- **Report:** [Windows Security Log Analysis (PDF)](<Module%201/Lab%201%20%E2%80%94%20Windows%20Security%20Log%20Analysis/reports/Windows-Security-Log-Analysis.pdf>)
+- **Evidence:** [25 screenshots](<Module%201/Lab%201%20%E2%80%94%20Windows%20Security%20Log%20Analysis/screenshots/>)
 
 ## Lab 2 — Log Analysis with CLI Tools
 
-**Focus:** Analyze a fictional Apache access log with Linux command-line tools.
+Analyzed a fictional Apache access log using Linux command-line tools.
 
-- Count requests and unique clients; summarize status codes, paths, methods, and activity by time.
-- Review scanning and web-attack-like request patterns as investigative leads, not proof of compromise.
-- **Reports:** [Report archive](<Module 1/Lab 2 — Log Analysis with CLI Tools/reports/>), including the completion report, report template, and [supplemental PDF](<Module 1/Lab 2 — Log Analysis with CLI Tools/reports/LOG-ANALYSIS-KALI-EVIDENCE-REPORT-SUPPLEMENTAL.pdf>).
-- **Screenshots:** [11 Kali evidence images](<Module 1/Lab 2 — Log Analysis with CLI Tools/screenshots/>) showing the sample log, counts, status codes, pattern review, command-line exercises, and generated report.
+- Summarized request volume, clients, status codes, paths, methods, and timing.
+- Reviewed scanner-like and web-attack-like patterns as investigative leads—not proof of compromise.
+- Practiced log inspection with `awk`, `sed`, and `cut`.
+- **Completion report:** [Lab 2 report](<Module%201/Lab%202%20%E2%80%94%20Log%20Analysis%20with%20CLI%20Tools/reports/LAB-2-COMPLETION-REPORT.md>)
+- **Report template:** [Apache Log Analysis template](<Module%201/Lab%202%20%E2%80%94%20Log%20Analysis%20with%20CLI%20Tools/reports/LOG-ANALYSIS-REPORT-TEMPLATE.md>)
+- **PDF report:** [Log Analysis report (PDF)](<Module%201/Lab%202%20%E2%80%94%20Log%20Analysis%20with%20CLI%20Tools/reports/Log_Analysis_Kali_Evidence_Report.pdf>)
+- **Evidence:** [11 screenshots](<Module%201/Lab%202%20%E2%80%94%20Log%20Analysis%20with%20CLI%20Tools/screenshots/>)
 
 ## Lab 3 — Remote Access Tools
 
-**Focus:** Compare secure SSH and SFTP administration tools in an isolated, host-only virtual lab.
+Reviewed SSH and SFTP remote-access workflows using FileZilla, WinSCP, PuTTY, and MobaXterm.
 
-- Use FileZilla and WinSCP for SFTP, and PuTTY and MobaXterm for SSH.
-- Verify the SSH host-key fingerprint, transfer a harmless test file, compare SHA-256 hashes, and document cleanup.
-- **Reports:** [Report archive](<Module 1/Lab 3 — Remote Access Tools/reports/>), with a sanitized completion summary and report template. The original PDF is local-only.
-- **Screenshots:** [Screenshot archive](<Module 1/Lab 3 — Remote Access Tools/screenshots/>). The nine original screenshots are local-only and excluded from Git because they contain identifying details.
+- **Completion report:** [Lab 3 report](<Module%201/Lab%203%20%E2%80%94%20Remote%20Access%20Tools/reports/LAB-3-COMPLETION-REPORT.md>)
+- **Report template:** [Remote Access Tools template](<Module%201/Lab%203%20%E2%80%94%20Remote%20Access%20Tools/reports/REMOTE-ACCESS-TOOLS-REPORT-TEMPLATE.md>)
+- **PDF report:** [Remote Access Tools (PDF)](<Module%201/Lab%203%20%E2%80%94%20Remote%20Access%20Tools/reports/Remote_Access_Tools.pdf>)
+- Screenshots are not currently included in the repository.
+
+## Skills Practiced
+
+- Windows Security event review and correlation
+- Offline analysis of synthetic logs
+- Linux command-line log analysis
+- Evidence-based reporting and documenting limitations
+- SSH/SFTP security considerations and file-integrity checks
+
+## Scope and Safety
+
+These exercises are for defensive learning with synthetic data and systems you own or are explicitly authorized to investigate. Indicators and log patterns are investigative leads; by themselves, they do not prove compromise, attribution, or unauthorized activity.
 
 ## Privacy
 
-The original Remote Access PDF and screenshots contain personal and machine-identifying information. They remain local and are excluded by `.gitignore`; do not force-add or publish them.
+The Lab 3 PDF is currently included in this repository. Check it for personal or machine-identifying information, and redact or remove sensitive details before sharing it publicly. Do not publish passwords, private keys, credentials, or real production logs.
